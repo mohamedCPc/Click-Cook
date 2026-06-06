@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Cucina - Fine Italian Cuisine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🍽️ Click & Cook</h1>
+                </div>
+                <nav class="nav">
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="cta-btn">Reserve Now</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <div class="hero-content">
+        <h1>Click & Cook</h1>
+        <p>Fresh Food, Fast Delivery, Great Taste</p>
+<a href="#menu" class="hero-btn">Order Now</a>
+    </div>
+</section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <!-- Menu Categories -->
+            <div class="category-tabs">
+                <button class="category-btn active" data-category="appetizers">Appetizers</button>
+                <button class="category-btn" data-category="mains">Main Courses</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+                <button class="category-btn" data-category="beverages">Beverages</button>
+            </div>
+
+            <!-- Appetizers -->
+           <div class="menu-category active" data-category="appetizers">
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=300&h=300&fit=crop" alt="French Fries">
+            <h3>Crispy French Fries</h3>
+            <p>Golden crispy fries served with special sauce.</p>
+            <span class="price">$4.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Crispy French Fries', 4.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&h=300&fit=crop" alt="Mini Burger">
+            <h3>Mini Burger</h3>
+            <p>Juicy beef burger with cheese and fresh vegetables.</p>
+            <span class="price">$7.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Mini Burger', 7.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=300&fit=crop" alt="Fresh Salad">
+            <h3>Fresh Garden Salad</h3>
+            <p>Fresh vegetables with olive oil and lemon dressing.</p>
+            <span class="price">$5.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Fresh Garden Salad', 5.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1625944230945-1b7dd3b949ab?w=300&h=300&fit=crop" alt="Chicken Wings">
+            <h3>Chicken Wings</h3>
+            <p>Spicy grilled chicken wings with BBQ sauce.</p>
+            <span class="price">$8.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Chicken Wings', 8.99)">🛒 Add to Cart</button>
+        </div>
+
+    </div>
+</div>
+            </div>
+
+            <!-- Main Courses -->
+          <div class="menu-category" data-category="mains">
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=300&h=300&fit=crop" alt="Pasta">
+            <h3>Italian Pasta</h3>
+            <p>Fresh pasta with rich tomato sauce and parmesan cheese.</p>
+            <span class="price">$14.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Italian Pasta', 14.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=300&h=300&fit=crop" alt="Steak">
+            <h3>Grilled Steak</h3>
+            <p>Premium grilled steak served with vegetables.</p>
+            <span class="price">$21.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Grilled Steak', 21.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300&h=300&fit=crop" alt="Pizza">
+            <h3>Margherita Pizza</h3>
+            <p>Classic Italian pizza with mozzarella and basil.</p>
+            <span class="price">$16.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Margherita Pizza', 16.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=300&h=300&fit=crop" alt="Chicken">
+            <h3>Grilled Chicken</h3>
+            <p>Tender grilled chicken breast with herbs and sauce.</p>
+            <span class="price">$18.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Grilled Chicken', 18.99)">🛒 Add to Cart</button>
+        </div>
+
+    </div>
+</div>
+</div>
+            </div>
+
+            <!-- Desserts -->
+           <div class="menu-category" data-category="desserts">
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=300&h=300&fit=crop" alt="Tiramisu">
+            <h3>Tiramisu Classico</h3>
+            <p>Traditional coffee-flavored mascarpone dessert</p>
+            <span class="price">$8.99</span>
+            <button class="add-to-cart-btn">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=300&fit=crop" alt="Panna Cotta">
+            <h3>Panna Cotta ai Frutti di Bosco</h3>
+            <p>Silky vanilla panna cotta topped with fresh berry compote</p>
+            <span class="price">$9.99</span>
+            <button class="add-to-cart-btn">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1508737011454-12336cd137d7?w=300&h=300&fit=crop" alt="Cannoli">
+            <h3>Cannoli Siciliani</h3>
+            <p>Crispy shells filled with sweet ricotta cream</p>
+            <span class="price">$6.99</span>
+            <button class="add-to-cart-btn">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&h=300&fit=crop" alt="Cheesecake">
+            <h3>Italian Cheesecake</h3>
+            <p>Creamy cheesecake with berry topping</p>
+            <span class="price">$7.99</span>
+            <button class="add-to-cart-btn">🛒 Add to Cart</button>
+        </div>
+
+    </div>
+</div>
+            </div>
+
+            <!-- Beverages -->
+            <div class="menu-category" data-category="beverages">
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300&h=300&fit=crop" alt="Espresso">
+            <h3>Espresso Italiano</h3>
+            <p>Rich and authentic Italian espresso</p>
+            <span class="price">$3.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Espresso Italiano', 3.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=300&h=300&fit=crop" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Smooth espresso with steamed milk and foam</p>
+            <span class="price">$5.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Cappuccino', 5.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=300&h=300&fit=crop" alt="Wine">
+            <h3>House Wine Selection</h3>
+            <p>Premium red and white Italian wines</p>
+            <span class="price">$7.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('House Wine Selection', 7.99)">🛒 Add to Cart</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?w=300&h=300&fit=crop" alt="Lemon Drink">
+            <h3>Limoncello</h3>
+            <p>Refreshing Italian lemon beverage</p>
+            <span class="price">$6.99</span>
+            <button class="add-to-cart-btn" onclick="addItemToCart('Limoncello', 6.99)">🛒 Add to Cart</button>
+        </div>
+
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Bella Cucina</h2>
+            <p>Since 1995, Bella Cucina has been serving authentic Italian cuisine with a commitment to quality and tradition. Our chef, trained in Italy, brings decades of expertise to every dish. We source the finest ingredients to ensure every meal is an unforgettable experience.</p>
+        </div>
+    </section>
+
+    <!-- Contact/Footer Section -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>📍 Location</h3>
+                    <p>123 Italian Street<br>San Francisco, CA 94102<br>USA</p>
+                </div>
+                <div class="footer-section">
+                    <h3>⏰ Hours</h3>
+                    <p>Monday - Thursday: 11am - 10pm<br>Friday - Saturday: 11am - 11pm<br>Sunday: 12pm - 9pm</p>
+                </div>
+                <div class="footer-section">
+                    <h3>📞 Contact</h3>
+                    <p>Phone: (555) 123-4567<br>Email: info@bellacucina.com<br>Reservations: reserve@bellacucina.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>🌐 Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bella Cucina. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>📅 Make a Reservation</h2>
+            <form id="reservationForm">
+                <div class="form-group">
+                    <label for="resName">Name:</label>
+                    <input type="text" id="resName" required>
+                </div>
+                <div class="form-group">
+                    <label for="resEmail">Email:</label>
+                    <input type="email" id="resEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="resPhone">Phone:</label>
+                    <input type="tel" id="resPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="resDate">Date:</label>
+                    <input type="date" id="resDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="resTime">Time:</label>
+                    <input type="time" id="resTime" required>
+                </div>
+                <div class="form-group">
+                    <label for="resGuests">Number of Guests:</label>
+                    <select id="resGuests" required>
+                        <option value="">Select...</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="7">7 Guests</option>
+                        <option value="8">8+ Guests</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Confirm Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>🛒 Your Order</h2>
+            <div id="cartItems">
+                <p style="text-align: center; color: #999;">No items in cart</p>
+            </div>
+            <div id="cartTotal" style="font-size: 1.3rem; font-weight: bold; text-align: right; margin: 2rem 0; display: none;">
+                Total: $<span id="totalAmount">0.00</span>
+            </div>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="orderName">Name:</label>
+                    <input type="text" id="orderName" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderEmail">Email:</label>
+                    <input type="email" id="orderEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderPhone">Phone:</label>
+                    <input type="tel" id="orderPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderAddress">Delivery Address:</label>
+                    <textarea id="orderAddress" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="deliveryTime">Preferred Delivery Time:</label>
+                    <select id="deliveryTime" required>
+                        <option value="">Select...</option>
+                        <option value="asap">ASAP (30-45 min)</option>
+                        <option value="1hour">Within 1 hour</option>
+                        <option value="2hours">Within 2 hours</option>
+                        <option value="schedule">Schedule (choose time)</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Place Order</button>
+                <button type="button" class="submit-btn" style="background-color: #95a5a6; margin-top: 0.5rem;" onclick="document.getElementById('cartItems').innerHTML = ''; document.getElementById('orderModal').style.display = 'none';">Clear Cart & Close</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>📞 Contact Us</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Name:</label>
+                    <input type="text" id="contactName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email:</label>
+                    <input type="email" id="contactEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactSubject">Subject:</label>
+                    <input type="text" id="contactSubject" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">Message:</label>
+                    <textarea id="contactMessage" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
